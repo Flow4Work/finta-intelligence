@@ -1,0 +1,106 @@
+{
+  "collectedAt": "2026-12-22",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/finta-ai",
+  "crosscheck": "https://www.similarweb.com/website/finta.ai/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 18120,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 24380,
+      "mom": 34.55
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      81.3
+    ],
+    [
+      "Search",
+      "검색",
+      11.2
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      6.9
+    ],
+    [
+      "Referrals",
+      "추천(레퍼럴)",
+      0.6
+    ],
+    [
+      "Email",
+      "이메일",
+      0
+    ],
+    [
+      "Social",
+      "소셜",
+      0
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0
+    ],
+    [
+      "Affiliate",
+      "제휴(어필리에이트)",
+      0
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      92.8
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      3.7
+    ],
+    [
+      "India",
+      "인도",
+      2.4
+    ],
+    [
+      "Canada",
+      "캐나다",
+      1.1
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 240,
+    "pagesPerVisit": 4.49,
+    "bounceRate": 37.3
+  },
+  "funnelSource": "https://finta.ai/careers/creator-partnerships-influencer-marketing-lead",
+  "terms": "https://finta.ai/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/finta.ai/overview/"
+  },
+  "targets": {
+    "visits": 31694,
+    "bounceRate": 40,
+    "referralAI": 12
+  },
+  "baselineVisits": 24380
+}

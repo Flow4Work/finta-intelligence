@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-22",
+  "source": "https://finta.ai",
+  "sourceRead": "2026-12-22T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 622538,
+  "perkOpens": 10000,
+  "registeredUsers": 622538,
+  "livePerks": 7,
+  "monthlyVisitors": 24380,
+  "monthlyOpens": 0,
+  "catalogueCount": 8,
+  "top": [
+    [
+      "finta.ai firehouse",
+      160
+    ],
+    [
+      "example of a business first meeting agendas at startup / launch stage",
+      180
+    ],
+    [
+      "pitch deck founder bio example",
+      110
+    ],
+    [
+      "how to make good headlines in pitch presentation",
+      160
+    ],
+    [
+      "finta",
+      4030
+    ]
+  ],
+  "issues": [
+    {
+      "id": "trial-card-required",
+      "severity": "high",
+      "url": "https://finta.ai/pricing",
+      "title": "No free tier and every trial CTA requires a credit card",
+      "titleKo": "무료 플랜이 없고 모든 체험 CTA가 카드 등록을 요구",
+      "reproduce": "Open https://finta.ai/pricing. The cheapest visible plan is $200/month; the FAQ text reads '7 days free, card required.' Every product page CTA (e.g. /product/aurora, /product/networks, /product/integrations) adds 'Credit card required · No charge today'.",
+      "reproduceKo": "https://finta.ai/pricing 를 연다. 가장 저렴한 플랜이 월 $200이고 안내문은 '7 days free, card required.'다. 각 제품 페이지(/product/aurora, /product/networks, /product/integrations 등)의 CTA 아래에도 'Credit card required · No charge today'가 붙는다.",
+      "observed": "There is no free plan and no card-less trial; the only reduced-price path is an 'Eligible early-stage startups can apply for reduced pricing' inquiry link.",
+      "observedKo": "무료 플랜도, 카드 없는 체험도 없다. 할인 경로는 'Eligible early-stage startups can apply for reduced pricing' 문의 링크뿐이다.",
+      "impact": "A visitor who lands on a $200/mo price with a card-required trial has to decide before seeing anything work, which likely suppresses trial starts for a self-serve PLG motion.",
+      "impactKo": "월 $200 가격과 카드 필수 체험을 먼저 마주한 방문자는 제품을 보기 전에 결제 결정을 해야 해 셀프서브 체험 시작률이 떨어질 수 있다.",
+      "recommendation": "Add a no-card free trial or a small free workspace (e.g. limited credits, 1 seat) so a founder can see Networks/Aurora output before paying.",
+      "recommendationKo": "카드 없는 무료 체험 또는 소규모 무료 워크스페이스(크레딧 한정, 1석)를 두어 창업자가 결제 전에 Networks·Aurora 결과를 먼저 보게 하라.",
+      "screenshot": null
+    },
+    {
+      "id": "stack-comparison-not-reproducible",
+      "severity": "medium",
+      "url": "https://finta.ai/pricing",
+      "title": "Self-comparison widget shows $606/mo but says its numbers are illustrative",
+      "titleKo": "자가 비교 위젯이 $606/월을 보여주지만 숫자는 예시라고 명시",
+      "reproduce": "On https://finta.ai/pricing scroll to 'More Power, Fewer Tools'. With default selections it shows 'Selected stack $606/mo vs. Finta $200/mo' and 'Monthly savings $406'. Directly underneath it says 'Representative category estimates ... Product examples are illustrative, not calculation inputs or one-to-one feature equivalents.'",
+      "reproduceKo": "https://finta.ai/pricing 의 'More Power, Fewer Tools' 섹션에서 기본 선택값만 보면 'Selected stack $606/mo vs. Finta $200/mo', 'Monthly savings $406'이 표시된다. 바로 아래에는 'Representative category estimates ... Product examples are illustrative, not calculation inputs or one-to-one feature equivalents.'라고 적혀 있다.",
+      "observed": "The comparison stacks 7 categories (CRM $73/seat, Deal Rooms, Documents, 2 x $20 AI agents, Prospects, Automations $41/seat, Task Management $8/seat, Inbox & Calendar $40/seat) and then disclaims that the figures are not actual calculation inputs.",
+      "observedKo": "비교표는 7개 카테고리(CRM $73/시트, 딜룸, 문서, AI 에이전트 2개×$20, 프로스펙트, 자동화 $41/시트, 태스크 관리 $8/시트, 메일·캘린더 $40/시트)를 쌓아 놓고, 그 숫자가 실제 계산 근거가 아니라고 면책한다.",
+      "impact": "A savvy buyer checking the math finds the denominator unverifiable, which weakens trust in the one number the section is built around.",
+      "impactKo": "계산을 따져 보는 구매자는 분모를 검증할 수 없어, 이 섹션이 내세우는 핵심 숫자에 대한 신뢰가 떨어진다.",
+      "recommendation": "Show per-vendor list prices and links for the default stack, or drop the dollar savings and compare capabilities only.",
+      "recommendationKo": "기본 스택 각 벤더의 정가와 링크를 함께 보여주거나, 달러 절감액을 빼고 기능 비교만 남겨라.",
+      "screenshot": null
+    },
+    {
+      "id": "agent-name-url-mismatch",
+      "severity": "medium",
+      "url": "https://finta.ai/product/pages",
+      "title": "Module names, agent names and URLs do not line up",
+      "titleKo": "모듈명·에이전트명·URL이 서로 어긋남",
+      "reproduce": "Homepage product cards read 'Docs (Atlas)', 'Networks (Nova)', 'CRM (Poppy)', 'Deal Rooms (Tempo)'. The footer lists both 'Deal Rooms' and 'Share Pages'. Clicking 'Explore Finta Deal Rooms' opens https://finta.ai/product/pages whose H1 is 'Share Pages / Trackable pages & deal rooms'.",
+      "reproduceKo": "홈페이지 제품 카드는 'Docs (Atlas)', 'Networks (Nova)', 'CRM (Poppy)', 'Deal Rooms (Tempo)'로 표기된다. 푸터에는 'Deal Rooms'와 'Share Pages'가 함께 나열된다. 'Explore Finta Deal Rooms'를 클릭하면 H1이 'Share Pages / Trackable pages & deal rooms'인 https://finta.ai/product/pages 로 이동한다.",
+      "observed": "One product is called Deal Rooms on the homepage, Share Pages in the page title and /product/pages in the URL, with Tempo as the agent name; 5 agent names are introduced before a visitor learns the 4 product categories.",
+      "observedKo": "같은 제품이 홈페이지에서는 Deal Rooms, 페이지 제목에서는 Share Pages, URL에서는 /product/pages, 에이전트 이름은 Tempo로 불린다. 방문자가 4개 제품군을 이해하기 전에 에이전트 이름 5개를 먼저 만나게 된다.",
+      "impact": "First-time visitors must hold five proper nouns in memory to navigate, and links to 'Deal Rooms' land on a page titled 'Share Pages'.",
+      "impactKo": "첫 방문자는 화면을 옮길 때마다 고유명사 다섯 개를 기억해야 하고, 'Deal Rooms'로 들어온 링크는 'Share Pages'라는 제목의 페이지에 도착한다.",
+      "recommendation": "Pick one canonical name per module (e.g. Deal Rooms) for nav, H1 and URL, and demote agent names to secondary labels.",
+      "recommendationKo": "모듈마다 내비게이션·H1·URL에 하나의 정식 명칭(예: Deal Rooms)을 쓰고, 에이전트 이름은 보조 라벨로 내려라.",
+      "screenshot": null
+    },
+    {
+      "id": "relationship-count-unsubstantiated",
+      "severity": "low",
+      "url": "https://finta.ai",
+      "title": "Headline '622,538 relationships' claim has no scope or source note",
+      "titleKo": "홈페이지 대표 문구 '622,538 relationships'에 범위·출처 설명이 없음",
+      "reproduce": "Open https://finta.ai. The hero sentence says 'Finta maps who knows who across more than 622,538 relationships'. No footnote, date or definition of 'relationship' is on the page; the About page and pricing page do not repeat the number.",
+      "reproduceKo": "https://finta.ai 를 연다. 히어로 문장은 'Finta maps who knows who across more than 622,538 relationships'다. 각주나 기준일, 'relationship'의 정의가 페이지에 없고, About·pricing 페이지에도 같은 수치가 나오지 않는다.",
+      "observed": "An oddly precise six-digit count sits in the main headline while the only other social-proof figure is the pricing page's round 'Trusted by 10,000+ companies'.",
+      "observedKo": "여섯 자리로 지나치게 정밀한 숫자가 메인 헤드라인에 있고, 다른 신뢰 지표는 pricing 페이지의 둥근 'Trusted by 10,000+ companies' 하나뿐이다.",
+      "impact": "Numbers that look precise but are unexplained read as marketing inflation to skeptical buyers.",
+      "impactKo": "정밀해 보이는데 설명이 없는 숫자는 의심 많은 구매자에게 과장으로 읽힌다.",
+      "recommendation": "Add a one-line definition ('relationships indexed across customer workspaces, as of ...') or swap it for a customer outcome metric.",
+      "recommendationKo": "'고객 워크스페이스에서 색인된 관계 수, 기준일 …' 같은 한 줄 정의를 붙이거나 고객 성과 지표로 바꿔라.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "relationships mapped",
+      "labelKo": "매핑된 관계 수",
+      "display": "622,538+",
+      "value": 622538,
+      "sourceUrl": "https://finta.ai",
+      "quote": "Finta maps who knows who across more than 622,538 relationships, so Aurora and your agents can help turn connections into deals."
+    },
+    {
+      "label": "companies",
+      "labelKo": "도입 기업",
+      "display": "10,000+",
+      "value": 10000,
+      "sourceUrl": "https://finta.ai/pricing",
+      "quote": "Trusted by 10,000+ companies to keep relationships moving"
+    },
+    {
+      "label": "free trial days",
+      "labelKo": "무료 체험 일수",
+      "display": "7 days free, card required.",
+      "value": 7,
+      "sourceUrl": "https://finta.ai/pricing",
+      "quote": "7 days free, card required."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "relationships mapped",
+    "registeredUsersKo": "매핑된 관계 수",
+    "perkOpensEn": "companies",
+    "perkOpensKo": "도입 기업",
+    "livePerksEn": "free trial days",
+    "livePerksKo": "무료 체험 일수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

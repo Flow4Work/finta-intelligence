@@ -1,0 +1,554 @@
+{
+  "checkedAt": "2026-12-22",
+  "contentPages": [
+    [
+      "Home — Turn relationships into your next deal",
+      "홈 — 관계를 다음 딜로",
+      "https://finta.ai"
+    ],
+    [
+      "Pricing — Choose how you keep the deal moving",
+      "요금제 — 딜을 굴리는 방식 선택",
+      "https://finta.ai/pricing"
+    ],
+    [
+      "Aurora — Context-aware AI agent",
+      "Aurora — 맥락을 아는 AI 에이전트",
+      "https://finta.ai/product/aurora"
+    ],
+    [
+      "Networks — Relationship strength & warm paths",
+      "Networks — 관계 강도와 웜 경로",
+      "https://finta.ai/product/networks"
+    ],
+    [
+      "CRM — Relationship intelligence & inbox context",
+      "CRM — 관계 인텔리전스와 받은편지함 맥락",
+      "https://finta.ai/product/crm"
+    ],
+    [
+      "Share Pages — Trackable deal rooms & documents",
+      "Share Pages — 추적 가능한 딜룸·문서",
+      "https://finta.ai/product/pages"
+    ],
+    [
+      "Documents — AI-ready document library",
+      "Documents — AI가 읽는 문서 라이브러리",
+      "https://finta.ai/product/documents"
+    ],
+    [
+      "Apps & Integrations — Inbox, calendar & AI connections",
+      "앱·연동 — 받은편지함, 캘린더, AI 연결",
+      "https://finta.ai/product/integrations"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Affinity",
+      "price": "$2,000/user/yr (Essential)",
+      "free": [
+        "Relationship-intelligence CRM for investment firms and dealmakers; automatic email/calendar capture and relationship scoring.",
+        "투자사·딜메이커용 관계 인텔리전스 CRM. 이메일·캘린더 활동 자동 수집과 관계 점수화 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.affinity.co/pricing",
+      "note": [
+        "Relationship-intelligence CRM for investment firms and dealmakers; automatic email/calendar capture and relationship scoring.",
+        "투자사·딜메이커용 관계 인텔리전스 CRM. 이메일·캘린더 활동 자동 수집과 관계 점수화 제공."
+      ]
+    },
+    {
+      "name": "Attio",
+      "price": "Free $0; Plus $50/mo per workspace",
+      "free": [
+        "AI-native CRM that auto-builds records from email and calendar with agents and workflows.",
+        "이메일·캘린더에서 레코드를 자동 생성하는 AI 네이티브 CRM. 에이전트와 워크플로 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://attio.com/pricing",
+      "note": [
+        "AI-native CRM that auto-builds records from email and calendar with agents and workflows.",
+        "이메일·캘린더에서 레코드를 자동 생성하는 AI 네이티브 CRM. 에이전트와 워크플로 제공."
+      ]
+    },
+    {
+      "name": "DocSend",
+      "price": "—",
+      "free": [
+        "Virtual data rooms and document sharing with page-level engagement analytics (Dropbox).",
+        "페이지 단위 열람 분석을 제공하는 가상 데이터룸·문서 공유 (Dropbox)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.docsend.com/pricing/ (403 blocked)",
+      "note": [
+        "Virtual data rooms and document sharing with page-level engagement analytics (Dropbox).",
+        "페이지 단위 열람 분석을 제공하는 가상 데이터룸·문서 공유 (Dropbox)."
+      ]
+    },
+    {
+      "name": "Papermark",
+      "price": "Free €0; Pro €24/mo; Business €59/mo; Data Rooms €99/mo",
+      "free": [
+        "Open-source document sharing and data rooms with page-by-page analytics.",
+        "페이지별 분석을 제공하는 오픈소스 문서 공유·데이터룸."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.papermark.com/pricing",
+      "note": [
+        "Open-source document sharing and data rooms with page-by-page analytics.",
+        "페이지별 분석을 제공하는 오픈소스 문서 공유·데이터룸."
+      ]
+    },
+    {
+      "name": "folk",
+      "price": "$24/user/mo Standard (billed yearly); Premium $48; Enterprise $80",
+      "free": [
+        "Lightweight AI CRM for relationship-driven sales teams with LinkedIn extension and enrichment.",
+        "LinkedIn 확장·데이터 보강을 갖춘 관계 중심 세일즈팀용 경량 AI CRM."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://folk.app/pricing",
+      "note": [
+        "Lightweight AI CRM for relationship-driven sales teams with LinkedIn extension and enrichment.",
+        "LinkedIn 확장·데이터 보강을 갖춘 관계 중심 세일즈팀용 경량 AI CRM."
+      ]
+    },
+    {
+      "name": "OpenVC",
+      "price": "Free",
+      "free": [
+        "Free investor database and fundraising platform that matches founders with investors.",
+        "창업자와 투자자를 매칭해 주는 무료 투자자 데이터베이스·펀드레이징 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.openvc.app/ (site blocked by Cloudflare; 'raise for free' positioning from search snippet)",
+      "note": [
+        "Free investor database and fundraising platform that matches founders with investors.",
+        "창업자와 투자자를 매칭해 주는 무료 투자자 데이터베이스·펀드레이징 플랫폼."
+      ]
+    },
+    {
+      "name": "Fundraisly",
+      "price": "—",
+      "free": [
+        "AI fundraising agent that finds investors and books qualified meetings for founders.",
+        "투자자를 찾아 창업자 대신 미팅을 잡아주는 AI 펀드레이징 에이전트."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://fundraisly.com/pricing (404)",
+      "note": [
+        "AI fundraising agent that finds investors and books qualified meetings for founders.",
+        "투자자를 찾아 창업자 대신 미팅을 잡아주는 AI 펀드레이징 에이전트."
+      ]
+    },
+    {
+      "name": "EVE",
+      "price": "$500/mo and $2,500/mo plans ($0 success fee)",
+      "free": [
+        "AI fundraising platform for founders with flat monthly plans and no success fee or equity.",
+        "성공 수수료·지분 없이 월 정액제로 운영되는 창업자용 AI 펀드레이징 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://joineve.ai/pricing",
+      "note": [
+        "AI fundraising platform for founders with flat monthly plans and no success fee or equity.",
+        "성공 수수료·지분 없이 월 정액제로 운영되는 창업자용 AI 펀드레이징 플랫폼."
+      ]
+    },
+    {
+      "name": "Angel Match",
+      "price": "From $59/mo (Basic, billed yearly)",
+      "free": [
+        "Angel/VC investor database with outreach, pitch-deck hosting and CRM for founders.",
+        "아웃리치·피치덱 호스팅·CRM을 함께 제공하는 엔젤·VC 투자자 데이터베이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://angelmatch.io/pricing",
+      "note": [
+        "Angel/VC investor database with outreach, pitch-deck hosting and CRM for founders.",
+        "아웃리치·피치덱 호스팅·CRM을 함께 제공하는 엔젤·VC 투자자 데이터베이스."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Tech industry saw 46,000 layoffs in the first two months of 2024",
+        "Tech industry saw 46,000 layoffs in the first two months of 2024"
+      ],
+      "url": "https://news.ycombinator.com/item?id=39739039",
+      "note": [
+        "Hacker News discussion that linked to a Finta (trustfinta.com) blog post on layoffs and fundraising; 58 points and 29 comments make it the largest HN thread connected to the company.",
+        "Finta(trustfinta.com)의 감원·펀딩 블로그 글로 연결된 해커뉴스 토론으로, 58점·댓글 29개로 회사와 연결된 가장 큰 HN 스레드다."
+      ]
+    },
+    {
+      "title": [
+        "Companies expecting to reduce the number of new graduate hires by 2%",
+        "Companies expecting to reduce the number of new graduate hires by 2%"
+      ],
+      "url": "https://news.ycombinator.com/item?id=39816082",
+      "note": [
+        "Small HN submission linking to Finta’s Q1 2024 startup fundraising market report.",
+        "Finta의 2024년 1분기 스타트업 펀딩 시장 보고서로 연결되는 소규모 HN 게시물."
+      ]
+    },
+    {
+      "title": [
+        "Ask HN: How are founders finding investors without warm intros in 2025?",
+        "Ask HN: How are founders finding investors without warm intros in 2025?"
+      ],
+      "url": "https://news.ycombinator.com/item?id=45538546",
+      "note": [
+        "Founders discuss how to reach investors in 2025 without warm introductions; 12 comments show demand for the exact problem Finta targets.",
+        "2025년에 따뜻한 소개 없이 투자자를 만나는 방법을 창업자들이 논의한다. 댓글 12개로 Finta가 겨냥하는 문제의 수요를 보여준다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/trustfinta/",
+      "kind": [
+        "Official company page (linked from finta.ai footer)",
+        "공식 회사 페이지 (finta.ai 푸터에서 링크)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Creator landing pages for AI productivity audiences",
+        "AI 생산성 시청자를 위한 크리에이터 랜딩 페이지"
+      ],
+      "body": [
+        "Finta's public homepage sells an AI team that turns relationships into deals for fundraising, sales and partnerships. This role is hired to reach people learning AI agents, inbox zero and founder workflows, and those viewers currently land on a page about closing deals.",
+        "Finta 공개 홈페이지는 펀딩·세일즈·파트너십의 관계를 딜로 바꾸는 AI 팀을 내세웁니다. 이 포지션은 AI 에이전트, 인박스 제로, 창업자 워크플로우를 배우는 시청자를 데려오는 일을 맡는데, 지금 그 시청자는 딜 클로징 이야기가 있는 페이지로 떨어집니다."
+      ],
+      "hypothesis": [
+        "A landing page that mirrors the creator's own angle and demo lifts trial starts and inbox connections compared with the generic homepage.",
+        "크리에이터의 각도와 시연을 그대로 옮긴 랜딩 페이지는 일반 홈페이지보다 트라이얼 시작과 받은편지함 연결을 더 많이 만듭니다."
+      ],
+      "test": [
+        "Split creator traffic 50/50 for four weeks: creator page with its own demo and offer vs the default homepage, reading results only after 200 visitors per arm.",
+        "4주간 크리에이터 유입을 50대 50으로 나눠 전용 시연과 제안이 있는 페이지와 기본 홈페이지를 비교하고, 각 안 200명이 모인 뒤 결과를 읽습니다."
+      ],
+      "kpi": [
+        "Signup rate and inbox-connected rate per creator landing page",
+        "크리에이터 랜딩 페이지별 가입률과 받은편지함 연결률"
+      ],
+      "guardrail": [
+        "Trial-to-paid rate must not fall below the default page",
+        "트라이얼→유료 전환율이 기본 페이지보다 낮아지면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [
+          "homepage-positioning",
+          "pricing"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "target audience fit"
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Creator Pass trial without card friction",
+        "카드 없는 Creator Pass 체험"
+      ],
+      "body": [
+        "The pricing page lists $200, $500 and $1,000 per month plans with a 7-day trial and card required, while the posting asks creators to test Finta through a Creator Pass / Agent Trial. A creator filming an inbox-for-a-week experiment needs more than seven days and should not have to enter a card to start.",
+        "가격 페이지는 월 $200, $500, $1,000 플랜에 7일 트라이얼과 카드 등록을 요구하지만, 공고는 크리에이터가 Creator Pass / Agent Trial로 테스트하도록 합니다. 인박스 일주일 실험 영상을 찍는 크리에이터에게 7일은 짧고, 시작부터 카드를 넣게 할 이유도 없습니다."
+      ],
+      "hypothesis": [
+        "A longer creator-only trial with no card lifts the share of invited creators who actually publish about Finta.",
+        "카드 없이 더 오래 쓰는 크리에이터 전용 트라이얼은 초대된 크리에이터의 실제 콘텐츠 게시 비율을 높입니다."
+      ],
+      "test": [
+        "Two sequential cohorts of 10 invited creators over six weeks: standard 7-day trial vs a Creator Pass trial, comparing publish rate within 14 days.",
+        "6주간 초대 크리에이터 10명씩 두 차례 비교합니다. 기본 7일 트라이얼과 Creator Pass 트라이얼로 나눠 14일 내 게시율을 봅니다."
+      ],
+      "kpi": [
+        "Share of invited creators who publish or post feedback within 14 days",
+        "초대 크리에이터의 14일 내 콘텐츠 게시 및 피드백 비율"
+      ],
+      "guardrail": [
+        "Paid conversion of creator-sourced accounts stays in line with the standard trial",
+        "크리에이터 유입 계정의 유료 전환이 기본 트라이얼과 비슷한 수준 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "trial-friction"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [
+          2
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Comparison page against OpenClaw and Claude Cowork",
+        "OpenClaw·Claude Cowork 비교 페이지"
+      ],
+      "body": [
+        "The posting names content concepts such as I tested Finta vs OpenClaw, Hermes Agent, and Claude Cowork and Can Finta replace my AI agent stack. A direct check of finta.ai/compare returned 404, so creators have no public comparison page to link to when they make that video.",
+        "공고는 I tested Finta vs OpenClaw, Hermes Agent, and Claude Cowork, Can Finta replace my AI agent stack 같은 콘텐츠 콘셉트를 직접 언급합니다. finta.ai/compare가 404인 것을 확인했으니, 크리에이터가 그런 영상을 만들 때 걸 링크할 공개 비교 페이지가 없습니다."
+      ],
+      "hypothesis": [
+        "A comparison page gives creators a citable link and captures search demand for competitor and AI agent terms, lifting trials from creator and search traffic.",
+        "비교 페이지는 크리에이터가 인용할 링크를 주고 경쟁 제품·AI 에이전트 검색 수요를 받아 크리에이터 및 검색 유입 트라이얼을 늘립니다."
+      ],
+      "test": [
+        "Publish the comparison page, link it from five creator pages and test linked vs unlinked creator pages for eight weeks.",
+        "비교 페이지를 공개하고 크리에이터 페이지 5곳에 링크를 달아, 링크 유무 두 안을 8주간 비교합니다."
+      ],
+      "kpi": [
+        "Comparison page sessions to trial start rate",
+        "비교 페이지 방문 대비 트라이얼 시작률"
+      ],
+      "guardrail": [
+        "Brand search bounce rate does not increase",
+        "브랜드 검색 이탈률이 오르지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "missing-comparisons"
+        ],
+        "reviewTopics": [
+          "competitor comparison"
+        ],
+        "pages": [
+          3
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Move inbox connect earlier in onboarding",
+        "온보딩 초반에 받은편지함 연결 배치"
+      ],
+      "body": [
+        "Connected inbox and calendar rate is one of the metrics this role must track, and the homepage says Finta maps relationships in your inbox and calendar once you connect your inbox. If that step sits late in onboarding, creators see Aurora before it has the context that makes the demo convincing.",
+        "받은편지함과 캘린더 연결률은 이 역할이 추적해야 할 지표이고, 홈페이지는 받은편지함을 연결하면 Finta가 관계를 지도로 만든다고 설명합니다. 이 단계가 온보딩 뒤쪽에 있으면 크리에이터는 시연이 설득력 있어지는 맥락 없이 오로라를 먼저 보게 됩니다."
+      ],
+      "hypothesis": [
+        "Asking for inbox connect before the first Aurora prompt raises the connected rate and early Aurora usage.",
+        "첫 오로라 질문 전에 받은편지함 연결을 요청하면 연결률과 초기 오로라 사용이 올라갑니다."
+      ],
+      "test": [
+        "A/B test two onboarding step orders for two weeks on new signups from creator links.",
+        "크리에이터 링크로 가입한 신규 계정을 2주간 두 가지 온보딩 순서로 A/B 테스트합니다."
+      ],
+      "kpi": [
+        "Inbox connected rate and Aurora active rate in week one",
+        "첫 주 받은편지함 연결률과 오로라 활성률"
+      ],
+      "guardrail": [
+        "Signup completion rate does not drop",
+        "가입 완료율이 떨어지면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [
+          "onboarding-friction"
+        ],
+        "reviewTopics": [
+          "onboarding"
+        ],
+        "pages": [
+          4
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Referral code field for creator audiences",
+        "크리에이터 시청자용 추천 코드 입력"
+      ],
+      "body": [
+        "The posting tracks revenue by creator and affiliate payout, which only works if attribution survives long enough to cover a creator video cycle. UTM links alone can be lost when viewers come back days later or type the brand name directly.",
+        "공고는 크리에이터별 매출과 제휴 정산을 추적하는데, 크리에이터 영상 주기만큼 귀속이 유지돼야 성립합니다. UTM 링크만으로는 시청자가 며칠 뒤 브랜드명을 직접 검색해 들어오면 추적이 끊깁니다."
+      ],
+      "hypothesis": [
+        "An optional referral code at signup, shown on creator pages, raises attributed paid conversions without hurting signup completion.",
+        "크리에이터 페이지에 노출한 선택형 추천 코드는 가입 완료율을 해치지 않으면서 귀속 유료 전환을 늘립니다."
+      ],
+      "test": [
+        "Two creator cohorts over four weeks: link-only attribution vs link plus optional code field.",
+        "4주간 크리에이터 두 집단으로 링크 전용 추적과 선택형 코드 입력을 비교합니다."
+      ],
+      "kpi": [
+        "Attributed paid conversions per creator",
+        "크리에이터별 귀속 유료 전환 수"
+      ],
+      "guardrail": [
+        "Signup completion rate stays within one point of control",
+        "가입 완료율이 비교군 대비 1포인트 이내 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "affiliate-attribution"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [
+          5
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "finta|finta app|finta ai|finta review"
+    },
+    {
+      "id": "creator-program",
+      "name": [
+        "Creator Pass & affiliate",
+        "크리에이터 패스·제휴"
+      ],
+      "color": "#b45309",
+      "match": "creator pass|creator program|affiliate program|influencer program|creator payout"
+    },
+    {
+      "id": "ai-agent-comparison",
+      "name": [
+        "AI agent comparison",
+        "AI 에이전트 비교"
+      ],
+      "color": "#7c3aed",
+      "match": "finta vs|openclaw|hermes agent|claude cowork|claude code|ai agent comparison|ai agent stack"
+    },
+    {
+      "id": "ai-productivity",
+      "name": [
+        "AI productivity",
+        "AI 생산성"
+      ],
+      "color": "#0e7490",
+      "match": "ai productivity|ai chief of staff|ai inbox|inbox zero|ai assistant for founders|ai workspace|ai automation"
+    },
+    {
+      "id": "creator-marketing",
+      "name": [
+        "Creator marketing",
+        "크리에이터 마케팅"
+      ],
+      "color": "#be123c",
+      "match": "influencer marketing|creator marketing|youtube sponsorship|creator partnership"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "creator-program",
+    "ai-agent-comparison",
+    "ai-productivity",
+    "creator-marketing",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & credits",
+      "가격·크레딧"
+    ],
+    "support": [
+      "Customer support",
+      "고객지원"
+    ],
+    "reliability": [
+      "Reliability & uptime",
+      "안정성·장애"
+    ],
+    "onboarding": [
+      "Onboarding & learning curve",
+      "온보딩·학습 난이도"
+    ],
+    "value": [
+      "Value for money",
+      "가성비"
+    ],
+    "trust": [
+      "Trust & data practices",
+      "신뢰·데이터 취급"
+    ],
+    "eligibility": [
+      "Eligibility & fit",
+      "자격·적합성"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

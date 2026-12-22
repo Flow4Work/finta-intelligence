@@ -1,0 +1,875 @@
+{
+  "reviews": [
+    {
+      "id": "cap-198720-kwame-2020",
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2020-02-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great tool for staying organized",
+      "titleI18n": [
+        "Great tool for staying organized",
+        "정리 정돈에 아주 좋은 도구"
+      ],
+      "summary": [
+        "An associate says the Equity Token feature kept all fundraising documents in one place and that support always answered within 24 hours.",
+        "한 어소시에이트는 Equity Token 기능 덕분에 펀딩 문서를 한곳에 모을 수 있었고, 문의하면 24시간 안에 항상 답을 받았다고 말한다."
+      ],
+      "text": "An associate says the Equity Token feature kept all fundraising documents in one place and that support always answered within 24 hours.",
+      "topic": "value",
+      "url": "https://www.capterra.com/p/198720/Finta/",
+      "listingUrl": "https://www.capterra.com/p/198720/Finta/",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "cap-198720-nick-2020",
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2020-02-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great product for managing equity",
+      "titleI18n": [
+        "Great product for managing equity",
+        "지분 관리를 위한 훌륭한 제품"
+      ],
+      "summary": [
+        "A CEO calls it easy to use, a replacement for spreadsheets and manual work and cheaper than competitor products, with only limited editing of data already entered as a drawback.",
+        "한 CEO는 사용이 쉽고 스프레드시트와 수작업을 대신하며 경쟁 제품보다 저렴하다고 평가하면서, 이미 입력한 데이터 수정이 제한적인 점을 단점으로 꼽았다."
+      ],
+      "text": "A CEO calls it easy to use, a replacement for spreadsheets and manual work and cheaper than competitor products, with only limited editing of data already entered as a drawback.",
+      "topic": "pricing",
+      "url": "https://www.capterra.com/p/198720/Finta/",
+      "listingUrl": "https://www.capterra.com/p/198720/Finta/",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "cap-198720-michelle-2020",
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2020-02-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great product and experience!",
+      "titleI18n": [
+        "Great product and experience!",
+        "제품도 경험도 훌륭해요!"
+      ],
+      "summary": [
+        "A product manager says Finta was extremely easy to use, sped up the fundraising process, stored all documents in one place and made signing easy.",
+        "한 프로덕트 매니저는 Finta가 매우 쓰기 쉽고 펀딩 과정을 빠르게 했으며, 모든 문서를 한곳에 보관하고 서명까지 쉽게 처리했다고 말한다."
+      ],
+      "text": "A product manager says Finta was extremely easy to use, sped up the fundraising process, stored all documents in one place and made signing easy.",
+      "topic": "value",
+      "url": "https://www.capterra.com/p/198720/Finta/",
+      "listingUrl": "https://www.capterra.com/p/198720/Finta/",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "as-1576067152-patekama-2022",
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "App Store (Finta Mobile)",
+      "rating": 5,
+      "date": "2022-05-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Love the app!",
+      "titleI18n": [
+        "Love the app!",
+        "앱이 정말 좋아요!"
+      ],
+      "summary": [
+        "A reviewer says using the Finta app for their fundraising has made things easy.",
+        "한 이용자는 Finta 앱으로 펀딩을 진행하니 일이 훨씬 수월해졌다고 평가했다."
+      ],
+      "text": "A reviewer says using the Finta app for their fundraising has made things easy.",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/finta-mobile/id1576067152",
+      "listingUrl": "https://apps.apple.com/us/app/finta-mobile/id1576067152",
+      "collectedAt": "2026-12-22"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "Capterra",
+      "rating": 5,
+      "reviewCount": 3,
+      "url": "https://www.capterra.com/p/198720/Finta/",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "5": "100"
+      },
+      "notes": "Capterra listing \"Finta Software Review 2026\" showed 5.0 from 3 reviews (5-star x3). All three reviews are from February 2020, when the product was sold as Equity Token / fundraising document tooling, and each is marked \"reviewer was invited by the vendor\". Page read through search-result snippets because a direct fetch was blocked by Cloudflare."
+    },
+    {
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "GetApp",
+      "rating": 5,
+      "reviewCount": 3,
+      "url": "https://www.getapp.com/nonprofit-software/a/finta",
+      "collectedAt": "2026-12-22",
+      "notes": "GetApp listing for the same product repeated the 5.0 average from 3 reviews (100% positive). Direct fetch returned HTTP 403; figures come from the indexed page summary."
+    },
+    {
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/products/finta/reviews",
+      "collectedAt": "2026-12-22",
+      "notes": "G2 seller profile shows \"Finta 0 reviews\" and an average star rating of 0.0 in two categories (Fundraising, Venture Capital Management). No buying insight is published."
+    },
+    {
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/posts/finta",
+      "collectedAt": "2026-12-22",
+      "notes": "Launch post \"Finta: Power your fundraise with just one tool that does it all.\" (2022-06-15) shows 97 points and #15 Day Rank; the Reviews tab says \"No reviews yet\". The launch discussion has several positive founder comments (see community)."
+    },
+    {
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "App Store (Finta Mobile)",
+      "rating": 5,
+      "reviewCount": 5,
+      "url": "https://apps.apple.com/us/app/finta-mobile/id1576067152",
+      "collectedAt": "2026-12-22",
+      "notes": "Apple iTunes lookup API for id 1576067152 (Finta Mobile, Finta Inc., version 2.3.17 released 2026-12-19) returned averageUserRating 5.0 with userRatingCount 5. The public review RSS feed returned no entries, so only the one App Store review text surfaced by search is listed in reviews."
+    },
+    {
+      "companyId": "finta",
+      "company": "Finta",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/finta.com",
+      "collectedAt": "2026-12-22",
+      "notes": "No Trustpilot profile exists for finta.ai (HTTP 404). finta.com (an unrelated accounting firm) and trustfinta.com are unclaimed profiles with 0 reviews, so Trustpilot carries no Finta rating."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-22",
+  "officialSources": [
+    {
+      "url": "https://finta.ai/pricing",
+      "type": "official website"
+    },
+    {
+      "url": "https://finta.ai/careers/creator-partnerships-influencer-marketing-lead",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-6977152c69",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-01-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Can't upload contacts",
+      "titleI18n": [
+        "Can't upload contacts",
+        "연락처 업로드 불가"
+      ],
+      "summary": [
+        "Reviewer says contacts could not be uploaded, errors were unhelpful, and calls the product trash with broken mapping.",
+        "연락처 업로드가 되지 않고 오류 안내도 불친절했으며, 매핑이 망가진 형편없는 제품이라고 평가했다."
+      ],
+      "text": "Reviewer says contacts could not be uploaded, errors were unhelpful, and calls the product trash with broken mapping.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6977152c69e6680f21961097",
+      "listingUrl": "https://www.trustpilot.com/reviews/6977152c69e6680f21961097",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6939b7db00",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2025-12-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Went down because of a bug in their…",
+      "titleI18n": [
+        "Went down because of a bug in their…",
+        "시스템 버그로 서비스가 중단됨"
+      ],
+      "summary": [
+        "An outage caused by a bug cost the reviewer multiple expensive leads, with no compensation and unhelpful support.",
+        "버그로 서비스가 멈춰 비싼 리드를 여러 건 잃었는데 보상도 없었고 지원도 불친절했다고 말한다."
+      ],
+      "text": "An outage caused by a bug cost the reviewer multiple expensive leads, with no compensation and unhelpful support.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6939b7db00077957bb4012bb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6939b7db00077957bb4012bb",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-67e2cce672",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2025-03-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Overpromises a next gen CRM",
+      "titleI18n": [
+        "Overpromises a next gen CRM",
+        "차세대 CRM이라기엔 과대광고"
+      ],
+      "summary": [
+        "Reviewer finds it worse than HubSpot’s free plan, with a too-small interface, slow support and no community.",
+        "HubSpot 무료 요금제보다 못하다고 평가하며, 인터페이스가 너무 작고 지원이 느리며 커뮤니티도 없다고 지적했다."
+      ],
+      "text": "Reviewer finds it worse than HubSpot’s free plan, with a too-small interface, slow support and no community.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/67e2cce6725529f0cbc24c05",
+      "listingUrl": "https://www.trustpilot.com/reviews/67e2cce6725529f0cbc24c05",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6acccb9acf",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-10-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Good product, very difficult to justify at this price",
+      "titleI18n": [
+        "Good product, very difficult to justify at this price",
+        "제품은 좋지만 이 가격은 정당화하기 어렵다"
+      ],
+      "summary": [
+        "Calls Attio a capable CRM but hard to justify on price, after a bad start in its Startup Program.",
+        "Attio가 유능한 CRM이긴 하지만 스타트업 프로그램에서 시작부터 꼬여 가격을 정당화하기 어렵다고 말한다."
+      ],
+      "text": "Calls Attio a capable CRM but hard to justify on price, after a bad start in its Startup Program.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6ae4bad793",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "on Growth plan/ scam plan",
+      "titleI18n": [
+        "on Growth plan/ scam plan",
+        "Growth 플랜, 사기 플랜"
+      ],
+      "summary": [
+        "After spending another $1,500 on processing, the reviewer says the AI ignored instructions, burned credits and support refused to help.",
+        "처리에 1,500달러를 더 쓴 뒤 AI가 지시를 무시하고 크레딧을 태웠으며 고객지원이 도와주지 않았다고 주장한다."
+      ],
+      "text": "After spending another $1,500 on processing, the reviewer says the AI ignored instructions, burned credits and support refused to help.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae4bad793d3ca381ba21a1a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae4bad793d3ca381ba21a1a",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6ace8f91ac",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sudden change in how Clay consumes credits",
+      "titleI18n": [
+        "Sudden change in how Clay consumes credits",
+        "크레딧 소모 방식이 갑자기 바뀜"
+      ],
+      "summary": [
+        "A user of over a year says all credits were burnt in five minutes and support was unclear about why.",
+        "1년 넘게 쓴 사용자는 크레딧이 5분 만에 모두 소진됐고 지원도 이유를 명확히 설명하지 못했다고 말한다."
+      ],
+      "text": "A user of over a year says all credits were burnt in five minutes and support was unclear about why.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ace8f91ac753def4b5dac5a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ace8f91ac753def4b5dac5a",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6ab9b3eaf3",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Garbage platform",
+      "titleI18n": [
+        "Garbage platform",
+        "쓰레기 같은 플랫폼"
+      ],
+      "summary": [
+        "Reviewer calls it unintuitive and slow, saying finding one contact’s email takes more than 10 clicks and paid trainings.",
+        "직관적이지 않고 느리며, 연락처 이메일 하나 찾는 데 10번 넘게 클릭하고 유료 교육까지 받아야 했다고 비판한다."
+      ],
+      "text": "Reviewer calls it unintuitive and slow, saying finding one contact’s email takes more than 10 clicks and paid trainings.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6ab9b3eaf352ca8a16a7181a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab9b3eaf352ca8a16a7181a",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6aa3b00cd3",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disgraceful vetting",
+      "titleI18n": [
+        "Disgraceful vetting",
+        "형편없는 검증"
+      ],
+      "summary": [
+        "Reviewer says their personal mobile number was sold on and used to pitch business products.",
+        "본인 개인 휴대폰 번호가 팔려나가 영업 전화를 받았다고 주장한다."
+      ],
+      "text": "Reviewer says their personal mobile number was sold on and used to pitch business products.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6a8b59b69f",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cant cancel my subscription",
+      "titleI18n": [
+        "Cant cancel my subscription",
+        "구독을 해지할 수 없음"
+      ],
+      "summary": [
+        "Reviewer says they were charged for months while on the free plan and could not delete the account.",
+        "무료 플랜인데도 몇 달간 결제가 계속됐고 계정도 삭제할 수 없었다고 말한다."
+      ],
+      "text": "Reviewer says they were charged for months while on the free plan and could not delete the account.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6a19a341e7",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-05-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Stealing credits from users",
+      "titleI18n": [
+        "Stealing credits from users",
+        "사용자 크레딧을 갈취함"
+      ],
+      "summary": [
+        "Reviewer accuses Clay of burning credits on unrequested runs and replacing the user’s own AI keys with Clay credits.",
+        "의도하지 않은 작업으로 크레딧을 태우고 사용자가 연결한 자체 AI 키를 Clay 크레딧으로 바꿔버렸다고 주장한다."
+      ],
+      "text": "Reviewer accuses Clay of burning credits on unrequested runs and replacing the user’s own AI keys with Clay credits.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a19a341e70c271193f34c8b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a19a341e70c271193f34c8b",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6a0df4bec4",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-05-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible software",
+      "titleI18n": [
+        "Terrible software",
+        "형편없는 소프트웨어"
+      ],
+      "summary": [
+        "Reviewer calls the app buggy, support unresponsive unless spammed, and the product very overpriced.",
+        "앱이 제대로 동작하지 않고 지원은 연락을 반복해야만 응답하며 가격이 지나치게 비싸다고 평가했다."
+      ],
+      "text": "Reviewer calls the app buggy, support unresponsive unless spammed, and the product very overpriced.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a0df4bec4b1340dce58d598",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a0df4bec4b1340dce58d598",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6a8d68fd12",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-08-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "First experience pretty rubbish",
+      "titleI18n": [
+        "First experience pretty rubbish",
+        "첫 경험이 꽤 형편없었음"
+      ],
+      "summary": [
+        "A new user hit a login and support loop (to contact support you must log in) and found onboarding forced irrelevant tool choices.",
+        "신규 사용자가 로그인과 지원 문의의 악순환을 겪었고, 온보딩에서 쓰지도 않는 도구를 강제로 고르게 했다고 말한다."
+      ],
+      "text": "A new user hit a login and support loop (to contact support you must log in) and found onboarding forced irrelevant tool choices.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6aa7a9ce20",
+      "companyId": "folk",
+      "company": "Folk",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-09-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Their customer service is a disaster",
+      "titleI18n": [
+        "Their customer service is a disaster",
+        "고객지원이 최악"
+      ],
+      "summary": [
+        "Reviewer says customer service is a disaster and that talking to a bot would be more effective.",
+        "고객지원이 형편없고 챗봇과 이야기하는 편이 더 나을 정도라고 평가했다."
+      ],
+      "text": "Reviewer says customer service is a disaster and that talking to a bot would be more effective.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aa7a9ce2077eccd4af703a8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa7a9ce2077eccd4af703a8",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6a516ebf1c",
+      "companyId": "folk",
+      "company": "Folk",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-07-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "easy out of box crm",
+      "titleI18n": [
+        "easy out of box crm",
+        "쓰기 쉬운 기본 CRM이지만"
+      ],
+      "summary": [
+        "Calls folk an easy out-of-the-box CRM with strong enrichment, but not useful in the age of AI agents.",
+        "기본 제공 기능과 데이터 보강은 좋은 CRM이지만 AI 에이전트 시대에는 유용하지 않다고 평가했다."
+      ],
+      "text": "Calls folk an easy out-of-the-box CRM with strong enrichment, but not useful in the age of AI agents.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6a516ebf1c98b249920b9eef",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a516ebf1c98b249920b9eef",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6a106cf9d6",
+      "companyId": "folk",
+      "company": "Folk",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-05-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Zero Communication from Folk",
+      "titleI18n": [
+        "Zero Communication from Folk",
+        "Folk의 소통 부재"
+      ],
+      "summary": [
+        "A company on a monthly plan says folk gave no guidance on how to import or adopt their data.",
+        "월 구독을 시작한 회사는 데이터 이전과 도입 방법에 대해 Folk가 아무 안내도 주지 않았다고 말한다."
+      ],
+      "text": "A company on a monthly plan says folk gave no guidance on how to import or adopt their data.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6a106cf9d6245e20861a3bca",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a106cf9d6245e20861a3bca",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-686c17b0c1",
+      "companyId": "unify",
+      "company": "Unify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2025-07-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "POOR TREATMENT OF POTENTIAL CUSTOMERS",
+      "titleI18n": [
+        "POOR TREATMENT OF POTENTIAL CUSTOMERS",
+        "잠재 고객을 형편없이 대함"
+      ],
+      "summary": [
+        "A prospect says a Unify agent booked a meeting, cancelled it after checking their website, then kept sending reminders; calls the CRM poor.",
+        "잠재 고객은 Unify 담당자가 미팅을 잡았다가 자사 웹사이트를 보고 취소한 뒤에도 계속 알림을 보냈다며 CRM도 형편없다고 평가했다."
+      ],
+      "text": "A prospect says a Unify agent booked a meeting, cancelled it after checking their website, then kept sending reminders; calls the CRM poor.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/686c17b0c16a995edb64a5ec",
+      "listingUrl": "https://www.trustpilot.com/reviews/686c17b0c16a995edb64a5ec",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "g2-affinity-terrible-crm",
+      "companyId": "affinity",
+      "company": "Affinity",
+      "platform": "G2",
+      "rating": 1,
+      "date": "2024-09-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible CRM; better off going w/ Streak or Hubspot",
+      "titleI18n": [
+        "Terrible CRM; better off going w/ Streak or Hubspot",
+        "형편없는 CRM, Streak나 HubSpot이 낫다"
+      ],
+      "summary": [
+        "A financial-services user rates Affinity 0/5, saying it was not useful and the price point made it worse, with unfriendly UX and a weak source of truth.",
+        "금융권 사용자는 Affinity를 0/5점으로 평가하며, 쓸모가 없고 가격 때문에 더 나빴으며 사용성이 불친절하고 데이터 원천으로도 약하다고 말한다."
+      ],
+      "text": "A financial-services user rates Affinity 0/5, saying it was not useful and the price point made it worse, with unfriendly UX and a weak source of truth.",
+      "topic": "value",
+      "url": "https://www.g2.com/products/affinity/reviews",
+      "listingUrl": "https://www.g2.com/products/affinity/reviews",
+      "collectedAt": "2026-12-22"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "affinity",
+      "company": "Affinity",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 73,
+      "url": "https://www.g2.com/products/affinity/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "5",
+        "2": "0",
+        "3": "0",
+        "4": "15",
+        "5": "79"
+      },
+      "notes": "Relationship-intelligence CRM for private capital. G2 rating and star split read from indexed G2 pages (direct fetch returns 403)."
+    },
+    {
+      "companyId": "affinity",
+      "company": "Affinity",
+      "platform": "Capterra",
+      "rating": 4.7,
+      "reviewCount": 3,
+      "url": "https://www.capterra.com/p/172301/Affinity/",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "4": "33",
+        "5": "67"
+      },
+      "notes": "Capterra summary: 4.7 from 3 reviews (5-star x2, 4-star x1); a reviewer complains about sluggish speed and limited reporting."
+    },
+    {
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 602,
+      "url": "https://www.g2.com/products/attio/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0",
+        "2": "1",
+        "3": "5",
+        "4": "35",
+        "5": "57"
+      },
+      "notes": "Agentic CRM. G2 page: 4.3 from 602 reviews (346/211/31/10/4), 572 reviews in the last 12 months."
+    },
+    {
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Capterra",
+      "rating": 4.1,
+      "reviewCount": 13,
+      "url": "https://www.capterra.com/p/259360/Attio/",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0",
+        "2": "23",
+        "3": "0",
+        "4": "31",
+        "5": "46"
+      },
+      "notes": "Capterra: 4.1 from 13 reviews (5-star 6, 4-star 4, 2-star 3); Customer Service sub-score 3.5 from 9 reviews."
+    },
+    {
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Trustpilot",
+      "rating": 3.6,
+      "reviewCount": 8,
+      "url": "https://www.trustpilot.com/review/attio.com",
+      "collectedAt": "2026-12-22",
+      "notes": "Trustpilot TrustScore 3.6 from 8 reviews, 6 of them in the last 12 months; profile is claimed."
+    },
+    {
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "G2",
+      "rating": 4.6,
+      "reviewCount": 235,
+      "url": "https://www.g2.com/products/clay-com-clay/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "2",
+        "2": "1",
+        "3": "0",
+        "4": "13",
+        "5": "82"
+      },
+      "notes": "Clay.com GTM data-enrichment platform (G2 slug clay-com-clay). 4.6 from 235 reviews (195/31/1/3/5 on the indexed copy)."
+    },
+    {
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 2.8,
+      "reviewCount": 28,
+      "url": "https://www.trustpilot.com/review/clay.com",
+      "collectedAt": "2026-12-22",
+      "notes": "Trustpilot clay.com: 2.8 from 28 reviews; the visible reviews are about Clay the GTM data platform (credits, enrichment, outbound)."
+    },
+    {
+      "companyId": "warmly",
+      "company": "Warmly",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 250,
+      "url": "https://www.g2.com/products/warmly-warmly/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0",
+        "2": "0",
+        "3": "3",
+        "4": "19",
+        "5": "76"
+      },
+      "notes": "AI inbound/website de-anonymisation and meeting agent. G2: 4.5 from 250 reviews."
+    },
+    {
+      "companyId": "warmly",
+      "company": "Warmly",
+      "platform": "Trustpilot",
+      "rating": 3.3,
+      "reviewCount": 5,
+      "url": "https://www.trustpilot.com/review/warmly.ai",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 3.3 from only 5 reviews, and 2 of those are about a plush-toy seller also called Warmly (blankets, plushie bunnies), not the software. The 3 on-topic reviews are all 5-star."
+    },
+    {
+      "companyId": "unify",
+      "company": "Unify",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 44,
+      "url": "https://www.g2.com/products/unify-unify/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "2",
+        "2": "0",
+        "3": "0",
+        "4": "13",
+        "5": "84"
+      },
+      "notes": "Unify GTM (unifygtm.com), AI outbound/website-intent platform. G2: 4.7 from 44 reviews (37/6/0/0/1)."
+    },
+    {
+      "companyId": "unify",
+      "company": "Unify",
+      "platform": "Capterra",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://www.capterra.com/p/10020612/Unify",
+      "collectedAt": "2026-12-22",
+      "notes": "Capterra: 5.0 from 1 review (June 2024)."
+    },
+    {
+      "companyId": "unify",
+      "company": "Unify",
+      "platform": "Trustpilot",
+      "rating": 3.2,
+      "reviewCount": 1,
+      "url": "https://www.trustpilot.com/review/unifygtm.com",
+      "collectedAt": "2026-12-22",
+      "notes": "Trustpilot: single 1-star review, TrustScore 3.2."
+    },
+    {
+      "companyId": "folk",
+      "company": "Folk",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 354,
+      "url": "https://www.g2.com/products/folk-folk/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0",
+        "2": "0",
+        "3": "3",
+        "4": "25",
+        "5": "70"
+      },
+      "notes": "Lightweight relationship CRM. G2: 4.5 from 354 reviews (249/90/12/0/3); most-cited cons are limited integrations and missing advanced sales features."
+    },
+    {
+      "companyId": "folk",
+      "company": "Folk",
+      "platform": "Capterra",
+      "rating": 4.5,
+      "reviewCount": 53,
+      "url": "https://www.capterra.com/p/251534/folk",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "2",
+        "2": "0",
+        "3": "2",
+        "4": "43",
+        "5": "53"
+      },
+      "notes": "Capterra: 4.5 from 53 reviews (5-star 28, 4-star 23, 3-star 1, 1-star 1)."
+    },
+    {
+      "companyId": "folk",
+      "company": "Folk",
+      "platform": "Trustpilot",
+      "rating": 3.9,
+      "reviewCount": 25,
+      "url": "https://www.trustpilot.com/review/folk.app",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 3.9 from 25 reviews; several 2-star complaints about support and onboarding."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-22",
+    "pages": [],
+    "counts": {
+      "attio": 4,
+      "clay": 8,
+      "folk": 3,
+      "unify": 1,
+      "affinity": 1
+    }
+  },
+  "brandLogos": {
+    "finta": "/brand/agent-mochi.webp",
+    "affinity": "",
+    "attio": "",
+    "clay": "",
+    "warmly": "",
+    "unify": "",
+    "folk": ""
+  },
+  "names": {
+    "finta": "Finta",
+    "affinity": "Affinity",
+    "attio": "Attio",
+    "clay": "Clay",
+    "warmly": "Warmly",
+    "unify": "Unify",
+    "folk": "Folk"
+  },
+  "profiles": {
+    "finta": {
+      "model": [
+        "AI relationship intelligence & deal workspace (fundraising / sales CRM)",
+        "AI 관계 인텔리전스·딜 워크스페이스 (펀드레이징·세일즈 CRM)"
+      ],
+      "price": [
+        "From $200/mo",
+        "시작가 $200/mo"
+      ],
+      "priceUrl": "https://finta.ai/pricing",
+      "difference": [
+        "Finta is an AI relationship and deal workspace led by a chief-of-staff agent called Aurora, which maps who knows who across connected inbox and calendar history so founders and relationship-led teams can find warm paths, run a CRM, share deal rooms and close deals.",
+        "Finta는 'Aurora'라는 최고비서 AI 에이전트가 이끄는 관계·딜 워크스페이스로, 연결된 이메일·캘린더 이력을 바탕으로 누가 누구와 연결돼 있는지 지도를 그려 창업자와 관계 중심 팀이 웜 경로를 찾고 CRM을 운영하며 딜룸을 공유해 딜을 성사시키도록 돕는다."
+      ]
+    }
+  },
+  "ownId": "finta"
+}

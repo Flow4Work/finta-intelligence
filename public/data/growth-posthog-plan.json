@@ -1,0 +1,73 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://finta.ai/careers/creator-partnerships-influencer-marketing-lead",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "creator_landing_view",
+      "Creator landing page loads with a creator or ref parameter",
+      "client",
+      "creator_id,ref,locale"
+    ],
+    [
+      "creator_cta_click",
+      "Visitor clicks the main call to action on a creator page",
+      "client",
+      "creator_id,cta_placement,experiment_variant"
+    ],
+    [
+      "signup_started",
+      "Signup form opens from a creator link",
+      "client",
+      "creator_id,utm_source,utm_campaign"
+    ],
+    [
+      "signup_completed",
+      "Account is created",
+      "server",
+      "creator_id,plan_intent,user_id"
+    ],
+    [
+      "trial_started",
+      "7-day trial starts after card entry",
+      "server",
+      "creator_id,plan"
+    ],
+    [
+      "inbox_connected",
+      "Google or Microsoft inbox is connected",
+      "server",
+      "creator_id,user_id,provider"
+    ],
+    [
+      "calendar_connected",
+      "Calendar is connected",
+      "server",
+      "creator_id,user_id"
+    ],
+    [
+      "aurora_first_run",
+      "First Aurora response is generated in the workspace",
+      "server",
+      "creator_id,user_id,agent"
+    ],
+    [
+      "aurora_active_week",
+      "Aurora used on three or more days in one week",
+      "server",
+      "creator_id,user_id,week"
+    ],
+    [
+      "paid_conversion",
+      "Trial converts to a paid plan",
+      "server",
+      "creator_id,plan,mrr"
+    ],
+    [
+      "affiliate_payout_due",
+      "A paid invoice is attributed to a creator code",
+      "server",
+      "creator_id,invoice_id,amount"
+    ]
+  ]
+}

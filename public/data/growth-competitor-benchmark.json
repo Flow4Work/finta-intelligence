@@ -1,0 +1,127 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Finta",
+      "domain": "finta.ai",
+      "visits": 24380,
+      "mom": 34.55,
+      "search": 11.2,
+      "direct": 81.3,
+      "source": "https://vaneform.com/e/finta-ai",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Affinity",
+      "domain": "affinity.co",
+      "visits": 331100,
+      "mom": -15.9,
+      "search": 7.8,
+      "direct": 75.5,
+      "source": "https://vaneform.com/e/affinity-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Relationship-intelligence CRM for investment firms and dealmakers; automatic email/calendar capture and relationship scoring."
+    },
+    {
+      "name": "Attio",
+      "domain": "attio.com",
+      "visits": 1080000,
+      "mom": -34.93,
+      "search": 9.2,
+      "direct": 65.1,
+      "source": "https://vaneform.com/e/attio-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-native CRM that auto-builds records from email and calendar with agents and workflows."
+    },
+    {
+      "name": "DocSend",
+      "domain": "docsend.com",
+      "visits": 2050000,
+      "mom": -6.28,
+      "search": 4.3,
+      "direct": 73.2,
+      "source": "https://vaneform.com/e/docsend-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Virtual data rooms and document sharing with page-level engagement analytics (Dropbox)."
+    },
+    {
+      "name": "Papermark",
+      "domain": "papermark.com",
+      "visits": 265550,
+      "mom": -7.69,
+      "search": 13.6,
+      "direct": 68.2,
+      "source": "https://vaneform.com/e/papermark-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Open-source document sharing and data rooms with page-by-page analytics."
+    },
+    {
+      "name": "folk",
+      "domain": "folk.app",
+      "visits": 182800,
+      "mom": -19.2,
+      "search": 26.1,
+      "direct": 46.2,
+      "source": "https://vaneform.com/e/folk-app",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Lightweight AI CRM for relationship-driven sales teams with LinkedIn extension and enrichment."
+    },
+    {
+      "name": "OpenVC",
+      "domain": "openvc.app",
+      "visits": 124330,
+      "mom": -38.05,
+      "search": 38.4,
+      "direct": 46.2,
+      "source": "https://vaneform.com/e/openvc-app",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Free investor database and fundraising platform that matches founders with investors."
+    },
+    {
+      "name": "Fundraisly",
+      "domain": "fundraisly.com",
+      "visits": 4410,
+      "mom": -43.43,
+      "search": 20.1,
+      "direct": 37.7,
+      "source": "https://vaneform.com/e/fundraisly-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI fundraising agent that finds investors and books qualified meetings for founders."
+    },
+    {
+      "name": "EVE",
+      "domain": "joineve.ai",
+      "visits": 2680,
+      "mom": -57.24,
+      "search": 30.3,
+      "direct": 39.8,
+      "source": "https://vaneform.com/e/joineve-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI fundraising platform for founders with flat monthly plans and no success fee or equity."
+    },
+    {
+      "name": "Angel Match",
+      "domain": "angelmatch.io",
+      "visits": 54330,
+      "mom": -30.19,
+      "search": 26.2,
+      "direct": 49.9,
+      "source": "https://vaneform.com/e/angelmatch-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Angel/VC investor database with outreach, pitch-deck hosting and CRM for founders."
+    }
+  ]
+}

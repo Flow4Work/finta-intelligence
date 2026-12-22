@@ -1,0 +1,20 @@
+{
+  "brand": "Finta",
+  "domain": "finta.ai",
+  "markets": [
+    "US"
+  ],
+  "jobRole": "Creator Partnerships & Influencer Marketing Lead",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-22T12:26:38.038Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}
