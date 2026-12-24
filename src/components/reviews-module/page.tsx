@@ -33,7 +33,9 @@ type OverviewRowModel={id:string;review:RecordData;content:React.ReactNode;actio
 const OverviewReviewRow=React.memo(function OverviewReviewRow({row,active,onPick}:{row:OverviewRowModel,active:boolean,onPick:(x:RecordData)=>void}){return <Item size="sm" className={'home-review-item review-index-row '+(active?'is-selected':'')} onClick={e=>{if(!(e.target as HTMLElement).closest('a,button'))onPick(row.review)}}><ItemContent className="home-review-content"><button className="home-review-select" type="button" aria-pressed={active} onClick={()=>onPick(row.review)}>{row.content}</button></ItemContent>{row.action}</Item>});
 export function ReviewsPage({lang,listOnly=false}:{lang:'en'|'ko';listOnly?:boolean}){
 const l=(en:string,ko:string)=>lang==='ko'?ko:en,b=(v:string[])=>v[lang==='ko'?1:0];
-const [brandMenu,setBrandMenu]=useState(false);const [id,setId]=useState(listOnly?ownId:'all'),[filter,setFilter]=useState('all'),[detailReview,setDetailReview]=useState('latest');
+const [brandMenu,setBrandMenu]=useState(false);const ownHasReviews: boolean=((snapshot as any).reviews??[]).length>0;
+	// recency fallback (2026-12-24): no own review inside the latest half-year -> open the Overview card on the recent rival reviews
+	const [id,setId]=useState(listOnly?(ownHasReviews?ownId:'all'):'all'),[filter,setFilter]=useState('all'),[detailReview,setDetailReview]=useState('latest');
 const allReviews=useMemo(()=>dataset.filter(x=>id==='all'||x.companyId===id).sort((a,b)=>id==='all'?(a.rating-b.rating||b.date.localeCompare(a.date)):b.date.localeCompare(a.date)),[id]);
 const ratings=ratingsAll.filter(x=>x.companyId===id),trustScore=ratings[0],reviews=allReviews,prof=profiles[id],company=undefined as RecordData|undefined;
 const ratedReview=(x:RecordData)=>x.kind==='review'&&number(x.rating)!=null&&x.rating>=1&&x.rating<=5;

@@ -1,106 +1,5 @@
 {
-  "reviews": [
-    {
-      "id": "cap-198720-kwame-2020",
-      "companyId": "finta",
-      "company": "Finta",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2020-02-19",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Great tool for staying organized",
-      "titleI18n": [
-        "Great tool for staying organized",
-        "정리 정돈에 아주 좋은 도구"
-      ],
-      "summary": [
-        "An associate says the Equity Token feature kept all fundraising documents in one place and that support always answered within 24 hours.",
-        "한 어소시에이트는 Equity Token 기능 덕분에 펀딩 문서를 한곳에 모을 수 있었고, 문의하면 24시간 안에 항상 답을 받았다고 말한다."
-      ],
-      "text": "An associate says the Equity Token feature kept all fundraising documents in one place and that support always answered within 24 hours.",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/198720/Finta/",
-      "listingUrl": "https://www.capterra.com/p/198720/Finta/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "cap-198720-nick-2020",
-      "companyId": "finta",
-      "company": "Finta",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2020-02-27",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Great product for managing equity",
-      "titleI18n": [
-        "Great product for managing equity",
-        "지분 관리를 위한 훌륭한 제품"
-      ],
-      "summary": [
-        "A CEO calls it easy to use, a replacement for spreadsheets and manual work and cheaper than competitor products, with only limited editing of data already entered as a drawback.",
-        "한 CEO는 사용이 쉽고 스프레드시트와 수작업을 대신하며 경쟁 제품보다 저렴하다고 평가하면서, 이미 입력한 데이터 수정이 제한적인 점을 단점으로 꼽았다."
-      ],
-      "text": "A CEO calls it easy to use, a replacement for spreadsheets and manual work and cheaper than competitor products, with only limited editing of data already entered as a drawback.",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/198720/Finta/",
-      "listingUrl": "https://www.capterra.com/p/198720/Finta/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "cap-198720-michelle-2020",
-      "companyId": "finta",
-      "company": "Finta",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2020-02-18",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Great product and experience!",
-      "titleI18n": [
-        "Great product and experience!",
-        "제품도 경험도 훌륭해요!"
-      ],
-      "summary": [
-        "A product manager says Finta was extremely easy to use, sped up the fundraising process, stored all documents in one place and made signing easy.",
-        "한 프로덕트 매니저는 Finta가 매우 쓰기 쉽고 펀딩 과정을 빠르게 했으며, 모든 문서를 한곳에 보관하고 서명까지 쉽게 처리했다고 말한다."
-      ],
-      "text": "A product manager says Finta was extremely easy to use, sped up the fundraising process, stored all documents in one place and made signing easy.",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/198720/Finta/",
-      "listingUrl": "https://www.capterra.com/p/198720/Finta/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "as-1576067152-patekama-2022",
-      "companyId": "finta",
-      "company": "Finta",
-      "platform": "App Store (Finta Mobile)",
-      "rating": 5,
-      "date": "2022-05-05",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Love the app!",
-      "titleI18n": [
-        "Love the app!",
-        "앱이 정말 좋아요!"
-      ],
-      "summary": [
-        "A reviewer says using the Finta app for their fundraising has made things easy.",
-        "한 이용자는 Finta 앱으로 펀딩을 진행하니 일이 훨씬 수월해졌다고 평가했다."
-      ],
-      "text": "A reviewer says using the Finta app for their fundraising has made things easy.",
-      "topic": "value",
-      "url": "https://apps.apple.com/us/app/finta-mobile/id1576067152",
-      "listingUrl": "https://apps.apple.com/us/app/finta-mobile/id1576067152",
-      "collectedAt": "2026-12-22"
-    }
-  ],
+  "reviews": [],
   "ratings": [
     {
       "companyId": "finta",
@@ -184,104 +83,29 @@
   ],
   "competitorReviews": [
     {
-      "id": "tp-6977152c69",
-      "companyId": "attio",
-      "company": "Attio",
+      "id": "st-ab8898649064",
+      "companyId": "folk",
+      "company": "folk",
       "platform": "Trustpilot",
       "rating": 1,
-      "date": "2026-01-26",
+      "date": "2026-11-27",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Can't upload contacts",
+      "title": "They dnt do what they promised,they lie…",
       "titleI18n": [
-        "Can't upload contacts",
-        "연락처 업로드 불가"
+        "They dnt do what they promised,they lie…",
+        "약속을 지키지 않고 거짓말을 합니다"
       ],
       "summary": [
-        "Reviewer says contacts could not be uploaded, errors were unhelpful, and calls the product trash with broken mapping.",
-        "연락처 업로드가 되지 않고 오류 안내도 불친절했으며, 매핑이 망가진 형편없는 제품이라고 평가했다."
+        "They dnt do what they promised,they lie ,they said recruit more people will reward you.but now no payments made for months now",
+        "약속한 걸 지키지 않고 거짓말을 합니다. 사람을 더 모집하면 보상하겠다고 해놓고 몇 달째 지급이 없습니다."
       ],
-      "text": "Reviewer says contacts could not be uploaded, errors were unhelpful, and calls the product trash with broken mapping.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/6977152c69e6680f21961097",
-      "listingUrl": "https://www.trustpilot.com/reviews/6977152c69e6680f21961097",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6939b7db00",
-      "companyId": "attio",
-      "company": "Attio",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-12-10",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Went down because of a bug in their…",
-      "titleI18n": [
-        "Went down because of a bug in their…",
-        "시스템 버그로 서비스가 중단됨"
-      ],
-      "summary": [
-        "An outage caused by a bug cost the reviewer multiple expensive leads, with no compensation and unhelpful support.",
-        "버그로 서비스가 멈춰 비싼 리드를 여러 건 잃었는데 보상도 없었고 지원도 불친절했다고 말한다."
-      ],
-      "text": "An outage caused by a bug cost the reviewer multiple expensive leads, with no compensation and unhelpful support.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/6939b7db00077957bb4012bb",
-      "listingUrl": "https://www.trustpilot.com/reviews/6939b7db00077957bb4012bb",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-67e2cce672",
-      "companyId": "attio",
-      "company": "Attio",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-03-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Overpromises a next gen CRM",
-      "titleI18n": [
-        "Overpromises a next gen CRM",
-        "차세대 CRM이라기엔 과대광고"
-      ],
-      "summary": [
-        "Reviewer finds it worse than HubSpot’s free plan, with a too-small interface, slow support and no community.",
-        "HubSpot 무료 요금제보다 못하다고 평가하며, 인터페이스가 너무 작고 지원이 느리며 커뮤니티도 없다고 지적했다."
-      ],
-      "text": "Reviewer finds it worse than HubSpot’s free plan, with a too-small interface, slow support and no community.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/67e2cce6725529f0cbc24c05",
-      "listingUrl": "https://www.trustpilot.com/reviews/67e2cce6725529f0cbc24c05",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6acccb9acf",
-      "companyId": "attio",
-      "company": "Attio",
-      "platform": "Trustpilot",
-      "rating": 2,
-      "date": "2026-10-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Good product, very difficult to justify at this price",
-      "titleI18n": [
-        "Good product, very difficult to justify at this price",
-        "제품은 좋지만 이 가격은 정당화하기 어렵다"
-      ],
-      "summary": [
-        "Calls Attio a capable CRM but hard to justify on price, after a bad start in its Startup Program.",
-        "Attio가 유능한 CRM이긴 하지만 스타트업 프로그램에서 시작부터 꼬여 가격을 정당화하기 어렵다고 말한다."
-      ],
-      "text": "Calls Attio a capable CRM but hard to justify on price, after a bad start in its Startup Program.",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
-      "listingUrl": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
-      "collectedAt": "2026-12-22"
+      "text": "They dnt do what they promised,they lie ,they said recruit more people will reward you.but now no payments made for months now",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b095c69d8b1cc937aa38f4b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b095c69d8b1cc937aa38f4b",
+      "collectedAt": "2026-12-24"
     },
     {
       "id": "tp-6ae4bad793",
@@ -309,6 +133,31 @@
       "collectedAt": "2026-12-22"
     },
     {
+      "id": "st-69c5a3475c19",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "on Growth plan/ scam plan",
+      "titleI18n": [
+        "on Growth plan/ scam plan",
+        "Growth 플랜인지 사기 플랜인지"
+      ],
+      "summary": [
+        "on Growth plan. AI showed samples were working fine and after spending another $1500 to process all my data, AI decided to ignore instructions and gave bogus info/spent all credits and actions. customer service refused to reinstate my credits",
+        "Growth 플랜을 쓰고 있는데, 샘플에서는 AI가 잘 동작하더니 데이터를 처리하느라 1,500달러를 더 쓴 뒤에는 지시를 무시하고 엉터리 정보를 주며 크레딧과 액션을 다 써버렸습니다. 고객지원은 크레딧 복구를 거부했습니다."
+      ],
+      "text": "on Growth plan. AI showed samples were working fine and after spending another $1500 to process all my data, AI decided to ignore instructions and gave bogus info/spent all credits and actions. customer service refused to reinstate my credits",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae4bad793d3ca381ba21a1a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae4bad793d3ca381ba21a1a",
+      "collectedAt": "2026-12-24"
+    },
+    {
       "id": "tp-6ace8f91ac",
       "companyId": "clay",
       "company": "Clay",
@@ -332,6 +181,81 @@
       "url": "https://www.trustpilot.com/reviews/6ace8f91ac753def4b5dac5a",
       "listingUrl": "https://www.trustpilot.com/reviews/6ace8f91ac753def4b5dac5a",
       "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-e7cb4ee30917",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sudden change in how Clay consumes credits",
+      "titleI18n": [
+        "Sudden change in how Clay consumes credits",
+        "크레딧 소모 방식이 갑자기 달라짐"
+      ],
+      "summary": [
+        "Ive been using Clay for a bit over a year now. I dont know what happened that all my credits got burnt within 5 minutes and that has never happened before. Support was unclear on what went different this time.",
+        "Clay를 1년 넘게 써왔는데, 어느 날 크레딧이 5분 만에 전부 소진돼 버렸습니다. 이런 적은 처음이었어요. 지원팀도 이번에 뭐가 달랐는지 명확히 설명하지 못했습니다."
+      ],
+      "text": "Ive been using Clay for a bit over a year now. I dont know what happened that all my credits got burnt within 5 minutes and that has never happened before. Support was unclear on what went different this time.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ace8f91ac753def4b5dac5a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ace8f91ac753def4b5dac5a",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "tp-6acccb9acf",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-10-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Good product, very difficult to justify at this price",
+      "titleI18n": [
+        "Good product, very difficult to justify at this price",
+        "제품은 좋지만 이 가격은 정당화하기 어렵다"
+      ],
+      "summary": [
+        "Calls Attio a capable CRM but hard to justify on price, after a bad start in its Startup Program.",
+        "Attio가 유능한 CRM이긴 하지만 스타트업 프로그램에서 시작부터 꼬여 가격을 정당화하기 어렵다고 말한다."
+      ],
+      "text": "Calls Attio a capable CRM but hard to justify on price, after a bad start in its Startup Program.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-7d0106b5e06a",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-10-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Good product, very difficult to justify at this price",
+      "titleI18n": [
+        "Good product, very difficult to justify at this price",
+        "제품은 괜찮지만 이 가격은 납득하기 어렵다"
+      ],
+      "summary": [
+        "Attio is a capable CRM, but after using it in a real business environment, I find the value proposition extremely difficult to justify. ... We were explicitly told by an Attio representative that we were eligible, with 80% off in the first year and 30% in the second. ... After we renewed at full price, Attio reversed its position",
+        "Attio는 쓸 만한 CRM이지만 실제 사업 환경에서 써보니 가격 대비 가치를 납득하기 어렵습니다. 스타트업 프로그램 대상이라며 1년 차 80%, 2년 차 30% 할인을 받을 수 있다고 담당자가 확인해 줬는데, 정가로 갱신한 뒤에는 그 안내가 잘못됐다며 입장을 번복했습니다."
+      ],
+      "text": "Attio is a capable CRM, but after using it in a real business environment, I find the value proposition extremely difficult to justify. ... We were explicitly told by an Attio representative that we were eligible, with 80% off in the first year and 30% in the second. ... After we renewed at full price, Attio reversed its position",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acccb9acfbd12762fb84262",
+      "collectedAt": "2026-12-24"
     },
     {
       "id": "tp-6ab9b3eaf3",
@@ -359,129 +283,29 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "tp-6aa3b00cd3",
+      "id": "st-d017dae707b3",
       "companyId": "clay",
       "company": "Clay",
       "platform": "Trustpilot",
       "rating": 1,
-      "date": "2026-09-11",
+      "date": "2026-09-28",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Disgraceful vetting",
+      "title": "Garbage platform",
       "titleI18n": [
-        "Disgraceful vetting",
-        "형편없는 검증"
+        "Garbage platform",
+        "쓰레기 같은 플랫폼"
       ],
       "summary": [
-        "Reviewer says their personal mobile number was sold on and used to pitch business products.",
-        "본인 개인 휴대폰 번호가 팔려나가 영업 전화를 받았다고 주장한다."
+        "Extremely difficult to use, not intuitive at all. ... Just to search a contact to find an email or phone number, it is more than 10 clicks, 6-8 filter builds and moving from screen to screen. We had to pay for multiple trainings because most people couldn't figure out even after watching their videos.",
+        "쓰기가 너무 어렵고 직관적이지 않습니다. 연락처 하나 검색해서 이메일이나 전화번호를 찾으려면 클릭만 10번이 넘고 필터를 6~8개 만들고 화면을 오가야 합니다. 직원들이 영상까지 봐도 못 따라와서 유료 교육을 여러 번 받아야 했어요."
       ],
-      "text": "Reviewer says their personal mobile number was sold on and used to pitch business products.",
-      "topic": "trust",
-      "url": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
-      "listingUrl": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6a8b59b69f",
-      "companyId": "clay",
-      "company": "Clay",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-08-23",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Cant cancel my subscription",
-      "titleI18n": [
-        "Cant cancel my subscription",
-        "구독을 해지할 수 없음"
-      ],
-      "summary": [
-        "Reviewer says they were charged for months while on the free plan and could not delete the account.",
-        "무료 플랜인데도 몇 달간 결제가 계속됐고 계정도 삭제할 수 없었다고 말한다."
-      ],
-      "text": "Reviewer says they were charged for months while on the free plan and could not delete the account.",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6a19a341e7",
-      "companyId": "clay",
-      "company": "Clay",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-05-29",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Stealing credits from users",
-      "titleI18n": [
-        "Stealing credits from users",
-        "사용자 크레딧을 갈취함"
-      ],
-      "summary": [
-        "Reviewer accuses Clay of burning credits on unrequested runs and replacing the user’s own AI keys with Clay credits.",
-        "의도하지 않은 작업으로 크레딧을 태우고 사용자가 연결한 자체 AI 키를 Clay 크레딧으로 바꿔버렸다고 주장한다."
-      ],
-      "text": "Reviewer accuses Clay of burning credits on unrequested runs and replacing the user’s own AI keys with Clay credits.",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/6a19a341e70c271193f34c8b",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a19a341e70c271193f34c8b",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6a0df4bec4",
-      "companyId": "clay",
-      "company": "Clay",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-05-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Terrible software",
-      "titleI18n": [
-        "Terrible software",
-        "형편없는 소프트웨어"
-      ],
-      "summary": [
-        "Reviewer calls the app buggy, support unresponsive unless spammed, and the product very overpriced.",
-        "앱이 제대로 동작하지 않고 지원은 연락을 반복해야만 응답하며 가격이 지나치게 비싸다고 평가했다."
-      ],
-      "text": "Reviewer calls the app buggy, support unresponsive unless spammed, and the product very overpriced.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/6a0df4bec4b1340dce58d598",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a0df4bec4b1340dce58d598",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6a8d68fd12",
-      "companyId": "clay",
-      "company": "Clay",
-      "platform": "Trustpilot",
-      "rating": 2,
-      "date": "2026-08-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "First experience pretty rubbish",
-      "titleI18n": [
-        "First experience pretty rubbish",
-        "첫 경험이 꽤 형편없었음"
-      ],
-      "summary": [
-        "A new user hit a login and support loop (to contact support you must log in) and found onboarding forced irrelevant tool choices.",
-        "신규 사용자가 로그인과 지원 문의의 악순환을 겪었고, 온보딩에서 쓰지도 않는 도구를 강제로 고르게 했다고 말한다."
-      ],
-      "text": "A new user hit a login and support loop (to contact support you must log in) and found onboarding forced irrelevant tool choices.",
+      "text": "Extremely difficult to use, not intuitive at all. ... Just to search a contact to find an email or phone number, it is more than 10 clicks, 6-8 filter builds and moving from screen to screen. We had to pay for multiple trainings because most people couldn't figure out even after watching their videos.",
       "topic": "onboarding",
-      "url": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
-      "collectedAt": "2026-12-22"
+      "url": "https://www.trustpilot.com/reviews/6ab9b3eaf352ca8a16a7181a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab9b3eaf352ca8a16a7181a",
+      "collectedAt": "2026-12-24"
     },
     {
       "id": "tp-6aa7a9ce20",
@@ -509,6 +333,306 @@
       "collectedAt": "2026-12-22"
     },
     {
+      "id": "st-fa6a8c8f08cf",
+      "companyId": "folk",
+      "company": "folk",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-09-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Their customer service is a disaster",
+      "titleI18n": [
+        "Their customer service is a disaster",
+        "고객지원은 재앙입니다"
+      ],
+      "summary": [
+        "Their customer service is a disaster, talking to 00' bot is more effective.",
+        "고객지원은 재앙입니다. 챗봇이랑 말하는 게 더 나을 정도예요."
+      ],
+      "text": "Their customer service is a disaster, talking to 00' bot is more effective.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aa7a9ce2077eccd4af703a8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa7a9ce2077eccd4af703a8",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "tp-6aa3b00cd3",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disgraceful vetting",
+      "titleI18n": [
+        "Disgraceful vetting",
+        "형편없는 검증"
+      ],
+      "summary": [
+        "Reviewer says their personal mobile number was sold on and used to pitch business products.",
+        "본인 개인 휴대폰 번호가 팔려나가 영업 전화를 받았다고 주장한다."
+      ],
+      "text": "Reviewer says their personal mobile number was sold on and used to pitch business products.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-1ccd07249287",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disgraceful vetting",
+      "titleI18n": [
+        "Disgraceful vetting",
+        "형편없는 검증"
+      ],
+      "summary": [
+        "Selling my personal mobile number to try and sell business products. Disgraceful vetting. If you are going to buy their system for this... good luck making sales!",
+        "제 개인 휴대폰 번호를 팔아서 영업 상품을 팔려고 하네요. 형편없는 검증입니다. 이런 시스템을 사서 쓰려면 영업이 잘 되길 빌어야 할 겁니다."
+      ],
+      "text": "Selling my personal mobile number to try and sell business products. Disgraceful vetting. If you are going to buy their system for this... good luck making sales!",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa3b00cd3bdaed3d6cdeca1",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "tp-6a8d68fd12",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-08-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "First experience pretty rubbish",
+      "titleI18n": [
+        "First experience pretty rubbish",
+        "첫 경험이 꽤 형편없었음"
+      ],
+      "summary": [
+        "A new user hit a login and support loop (to contact support you must log in) and found onboarding forced irrelevant tool choices.",
+        "신규 사용자가 로그인과 지원 문의의 악순환을 겪었고, 온보딩에서 쓰지도 않는 도구를 강제로 고르게 했다고 말한다."
+      ],
+      "text": "A new user hit a login and support loop (to contact support you must log in) and found onboarding forced irrelevant tool choices.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-1b54ed30127f",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-08-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "First experience pretty rubbish",
+      "titleI18n": [
+        "First experience pretty rubbish",
+        "첫인상이 정말 별로였어요"
+      ],
+      "summary": [
+        "First experience pretty rubbish... I can't login, contact support, to contact support please login!! Click the help button the help doesn't work. ... These guys need to fix their product, have a contact us page, have a phone number. dreadful",
+        "첫인상이 정말 별로였습니다. 로그인을 못 하겠는데 지원팀에 연락하려면 로그인을 하라니요. 도움말 버튼을 눌러도 작동하지 않습니다. 제품도 고치고 문의 페이지와 전화번호도 좀 만들어야 할 것 같습니다."
+      ],
+      "text": "First experience pretty rubbish... I can't login, contact support, to contact support please login!! Click the help button the help doesn't work. ... These guys need to fix their product, have a contact us page, have a phone number. dreadful",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8d68fd129df95d06d6c071",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "tp-6a8b59b69f",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cant cancel my subscription",
+      "titleI18n": [
+        "Cant cancel my subscription",
+        "구독을 해지할 수 없음"
+      ],
+      "summary": [
+        "Reviewer says they were charged for months while on the free plan and could not delete the account.",
+        "무료 플랜인데도 몇 달간 결제가 계속됐고 계정도 삭제할 수 없었다고 말한다."
+      ],
+      "text": "Reviewer says they were charged for months while on the free plan and could not delete the account.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-38c15dc18ba0",
+      "companyId": "clay",
+      "company": "Clay",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cant cancel my subscription",
+      "titleI18n": [
+        "Cant cancel my subscription",
+        "구독을 해지할 수가 없어요"
+      ],
+      "summary": [
+        "Cant cancel my subscription, company have been charging me for MONTHS with my account on free plan and they dont let me delete my account!",
+        "구독을 해지할 수가 없습니다. 계정은 무료 플랜인데 몇 달째 돈이 빠져나갔고 계정 삭제도 못 하게 막아놨어요."
+      ],
+      "text": "Cant cancel my subscription, company have been charging me for MONTHS with my account on free plan and they dont let me delete my account!",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8b59b69feabf993ed7e9c0",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-37c5aabc9345",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-08-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "How do people manage Apollo and Attio",
+      "titleI18n": [
+        "How do people manage Apollo and Attio",
+        "Apollo와 Attio를 같이 쓰는 사람들은 어떻게 하나요"
+      ],
+      "summary": [
+        "I am a big believer of Apollo for prospecting, sequencing and dialing (anything outbound). I hate that it does not have a CRM integration with Attio. ... This might be a deal breaker for me to migrate from Attio over to Hubspot or something.",
+        "아웃바운드 영업은 Apollo를 매우 선호하고 잘 씁니다. 그런데 Apollo에 Attio CRM 연동이 없다는 게 정말 싫습니다. 이 때문에 Attio에서 HubSpot으로 옮겨야 하나 고민될 정도입니다."
+      ],
+      "text": "I am a big believer of Apollo for prospecting, sequencing and dialing (anything outbound). I hate that it does not have a CRM integration with Attio. ... This might be a deal breaker for me to migrate from Attio over to Hubspot or something.",
+      "topic": "onboarding",
+      "url": "https://www.reddit.com/r/CRM/comments/1vuligv/",
+      "listingUrl": "https://www.reddit.com/r/CRM/comments/1vuligv/",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-b12d700d772a",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-08-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Is Attio's extension for scanning individual profiles on LinkedIn gone?",
+      "titleI18n": [
+        "Is Attio's extension for scanning individual profiles on LinkedIn gone?",
+        "링크드인 개별 프로필을 스캔하던 Attio 확장 프로그램이 사라졌나요?"
+      ],
+      "summary": [
+        "A few months ago I used the chrome extension for scanning individual profiles on linkedin to add to our Attio crm. Now all it scans when I go to a persons profile is 'linkedin.com' ... Tried everything like deleting the extension and downloading it again",
+        "몇 달 전까지는 크롬 확장 프로그램으로 링크드인 개별 프로필을 스캔해 Attio CRM에 추가했는데요. 이제는 프로필을 열어도 \"linkedin.com\"만 잡히고 회사는 직접 레코드를 만들어야 합니다. 확장 프로그램을 지웠다 다시 깔아도 그대로입니다."
+      ],
+      "text": "A few months ago I used the chrome extension for scanning individual profiles on linkedin to add to our Attio crm. Now all it scans when I go to a persons profile is 'linkedin.com' ... Tried everything like deleting the extension and downloading it again",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/CRM/comments/1vh5prt/",
+      "listingUrl": "https://www.reddit.com/r/CRM/comments/1vh5prt/",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-1e3a090fc5da",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "G2",
+      "rating": 2,
+      "date": "2026-07-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Limited AI Features, Needs Improvement",
+      "titleI18n": [
+        "Limited AI Features, Needs Improvement",
+        "AI 기능과 검색이 아쉽다"
+      ],
+      "summary": [
+        "I'm not the biggest fan of Attio. I'm used to HubSpot and Salesforce, and Attio feels pretty clunky compared to those. Its search functionality seems pretty limited, and I sometimes just want to easily find a contact or company, but it feels like it's missing a lot of options.",
+        "Attio가 그리 마음에 들지는 않습니다. HubSpot과 Salesforce에 익숙한 편인데 Attio는 그에 비해 꽤 투박한 느낌이고, 검색 기능도 제한적이라 연락처나 회사를 간단히 찾고 싶을 때 선택지가 많이 부족합니다."
+      ],
+      "text": "I'm not the biggest fan of Attio. I'm used to HubSpot and Salesforce, and Attio feels pretty clunky compared to those. Its search functionality seems pretty limited, and I sometimes just want to easily find a contact or company, but it feels like it's missing a lot of options.",
+      "topic": "reliability",
+      "url": "https://www.g2.com/products/attio/reviews/attio-review-13180007",
+      "listingUrl": "https://www.g2.com/products/attio/reviews/attio-review-13180007",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-51dc07c63254",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "G2",
+      "rating": 2,
+      "date": "2026-07-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Clean fast UI, but cannot handle edge cases or complexity",
+      "titleI18n": [
+        "Clean fast UI, but cannot handle edge cases or complexity",
+        "UI는 깔끔하고 빠르지만 복잡한 케이스는 버거움"
+      ],
+      "summary": [
+        "Despite its hype, its quite disappointing. I find myself trying to setup something slightly complex and the tool is just not able to handle it. ... their email sequences, workflows, and reports features cannot handle the simplest edge case.",
+        "입소문과 달리 꽤 실망스럽습니다. 조금만 복잡한 걸 설정하려고 하면 툴이 감당하지 못해요. 이메일 시퀀스, 워크플로, 리포트 기능은 가장 단순한 예외 케이스도 처리하지 못합니다."
+      ],
+      "text": "Despite its hype, its quite disappointing. I find myself trying to setup something slightly complex and the tool is just not able to handle it. ... their email sequences, workflows, and reports features cannot handle the simplest edge case.",
+      "topic": "reliability",
+      "url": "https://www.g2.com/products/attio/reviews/attio-review-13141563",
+      "listingUrl": "https://www.g2.com/products/attio/reviews/attio-review-13141563",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-5c60486ef607",
+      "companyId": "attio",
+      "company": "Attio",
+      "platform": "G2",
+      "rating": 2,
+      "date": "2026-07-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A CRM for Small Businesses not Scaling.",
+      "titleI18n": [
+        "A CRM for Small Businesses not Scaling.",
+        "스케일업에는 부족한 중소기업용 CRM"
+      ],
+      "summary": [
+        "Attio is missing several standard features, such as field permissions, validation rules, and currencies with conversions. ... Support has been extremely slow—my account manager doesn’t reply. There’s also no real concept of separate pipelines",
+        "필드 권한, 유효성 규칙, 환율이 적용되는 통화 등 기본 기능이 여럿 빠져 있습니다. 지원도 매우 느리고 담당 매니저는 답장을 하지 않아요. 영업 파이프라인을 따로 나누는 개념도 없습니다."
+      ],
+      "text": "Attio is missing several standard features, such as field permissions, validation rules, and currencies with conversions. ... Support has been extremely slow—my account manager doesn’t reply. There’s also no real concept of separate pipelines",
+      "topic": "support",
+      "url": "https://www.g2.com/products/attio/reviews/attio-review-13102784",
+      "listingUrl": "https://www.g2.com/products/attio/reviews/attio-review-13102784",
+      "collectedAt": "2026-12-24"
+    },
+    {
       "id": "tp-6a516ebf1c",
       "companyId": "folk",
       "company": "Folk",
@@ -534,79 +658,29 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "tp-6a106cf9d6",
+      "id": "st-a6355456eeca",
       "companyId": "folk",
-      "company": "Folk",
+      "company": "folk",
       "platform": "Trustpilot",
       "rating": 2,
-      "date": "2026-05-22",
+      "date": "2026-07-11",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Zero Communication from Folk",
+      "title": "easy out of box crm",
       "titleI18n": [
-        "Zero Communication from Folk",
-        "Folk의 소통 부재"
+        "easy out of box crm",
+        "바로 쓸 수 있는 간편한 CRM이지만"
       ],
       "summary": [
-        "A company on a monthly plan says folk gave no guidance on how to import or adopt their data.",
-        "월 구독을 시작한 회사는 데이터 이전과 도입 방법에 대해 Folk가 아무 안내도 주지 않았다고 말한다."
+        "easy out of box crm, with strong enrichment features... however not useful in world of agents",
+        "바로 쓸 수 있는 간편한 CRM이고 데이터 보강 기능도 강력하지만, 에이전트 시대에는 유용하지 않습니다."
       ],
-      "text": "A company on a monthly plan says folk gave no guidance on how to import or adopt their data.",
-      "topic": "onboarding",
-      "url": "https://www.trustpilot.com/reviews/6a106cf9d6245e20861a3bca",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a106cf9d6245e20861a3bca",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-686c17b0c1",
-      "companyId": "unify",
-      "company": "Unify",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-07-07",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "POOR TREATMENT OF POTENTIAL CUSTOMERS",
-      "titleI18n": [
-        "POOR TREATMENT OF POTENTIAL CUSTOMERS",
-        "잠재 고객을 형편없이 대함"
-      ],
-      "summary": [
-        "A prospect says a Unify agent booked a meeting, cancelled it after checking their website, then kept sending reminders; calls the CRM poor.",
-        "잠재 고객은 Unify 담당자가 미팅을 잡았다가 자사 웹사이트를 보고 취소한 뒤에도 계속 알림을 보냈다며 CRM도 형편없다고 평가했다."
-      ],
-      "text": "A prospect says a Unify agent booked a meeting, cancelled it after checking their website, then kept sending reminders; calls the CRM poor.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/686c17b0c16a995edb64a5ec",
-      "listingUrl": "https://www.trustpilot.com/reviews/686c17b0c16a995edb64a5ec",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "g2-affinity-terrible-crm",
-      "companyId": "affinity",
-      "company": "Affinity",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2024-09-30",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Terrible CRM; better off going w/ Streak or Hubspot",
-      "titleI18n": [
-        "Terrible CRM; better off going w/ Streak or Hubspot",
-        "형편없는 CRM, Streak나 HubSpot이 낫다"
-      ],
-      "summary": [
-        "A financial-services user rates Affinity 0/5, saying it was not useful and the price point made it worse, with unfriendly UX and a weak source of truth.",
-        "금융권 사용자는 Affinity를 0/5점으로 평가하며, 쓸모가 없고 가격 때문에 더 나빴으며 사용성이 불친절하고 데이터 원천으로도 약하다고 말한다."
-      ],
-      "text": "A financial-services user rates Affinity 0/5, saying it was not useful and the price point made it worse, with unfriendly UX and a weak source of truth.",
+      "text": "easy out of box crm, with strong enrichment features... however not useful in world of agents",
       "topic": "value",
-      "url": "https://www.g2.com/products/affinity/reviews",
-      "listingUrl": "https://www.g2.com/products/affinity/reviews",
-      "collectedAt": "2026-12-22"
+      "url": "https://www.trustpilot.com/reviews/6a516ebf1c98b249920b9eef",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a516ebf1c98b249920b9eef",
+      "collectedAt": "2026-12-24"
     }
   ],
   "competitorRatings": [
@@ -829,11 +903,9 @@
     "checkedAt": "2026-12-22",
     "pages": [],
     "counts": {
-      "attio": 4,
-      "clay": 8,
-      "folk": 3,
-      "unify": 1,
-      "affinity": 1
+      "folk": 5,
+      "clay": 12,
+      "attio": 7
     }
   },
   "brandLogos": {
